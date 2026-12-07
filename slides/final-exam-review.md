@@ -1,10 +1,12 @@
 # Final Exam Topic List (Fall 2026)
 
+[Click here for the practice exam](exam3_practice.pdf)
+
 # Format
 
 - Open notes: bring as much printed material as you want
 - Closed computers / phones / everything else
-- The final is cumulative, with approximately 60% of points covering material taught after Exam 2
+- The final is focused on material taught after Exam 2, but keep in mind that the material itself is cumulative in nature
 - Liberal partial credit applied - if unsure, explain your reasoning (even for multiple-choice questions)
 
 # Topics Since Exam 2
